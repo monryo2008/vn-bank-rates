@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-10T19:46:35.554032+07:00",
+  "updated_at": "2026-12-11T20:28:14.553930+07:00",
   "banks": {
     "vietcombank": {
       "name": "Vietcombank",
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25770.0,
-          "buy_transfer": 25800.0,
-          "sell": 26180.0
+          "buy_cash": 25840.0,
+          "buy_transfer": 25870.0,
+          "sell": 26250.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16658.55,
-          "buy_transfer": 16826.82,
-          "sell": 17366.02
+          "buy_cash": 16535.86,
+          "buy_transfer": 16702.89,
+          "sell": 17238.05
         },
         {
           "currency": "EUR",
-          "buy_cash": 27512.69,
-          "buy_transfer": 27790.6,
-          "sell": 28963.7
+          "buy_cash": 27485.28,
+          "buy_transfer": 27762.91,
+          "sell": 28934.72
         },
         {
           "currency": "JPY",
-          "buy_cash": 155.33,
-          "buy_transfer": 156.9,
-          "sell": 166.03
+          "buy_cash": 155.83,
+          "buy_transfer": 157.4,
+          "sell": 166.56
         },
         {
           "currency": "GBP",
-          "buy_cash": 32987.88,
-          "buy_transfer": 33321.09,
-          "sell": 34388.84
+          "buy_cash": 32876.2,
+          "buy_transfer": 33208.28,
+          "sell": 34272.26
         }
       ],
       "error": false,
@@ -43,33 +43,33 @@
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25788.0,
-          "buy_transfer": 25788.0,
-          "sell": 26168.0
+          "buy_cash": 25905.0,
+          "buy_transfer": 25905.0,
+          "sell": 26285.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16778.0,
-          "buy_transfer": 16839.0,
-          "sell": 17387.0
+          "buy_cash": 16663.0,
+          "buy_transfer": 16723.0,
+          "sell": 17271.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 27810.0,
-          "buy_transfer": 27832.0,
-          "sell": 29014.0
+          "buy_cash": 27736.0,
+          "buy_transfer": 27758.0,
+          "sell": 28935.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 157.2,
-          "buy_transfer": 157.48,
-          "sell": 166.35
+          "buy_cash": 157.57,
+          "buy_transfer": 157.85,
+          "sell": 166.73
         },
         {
           "currency": "GBP",
-          "buy_cash": 33388.0,
-          "buy_transfer": 33478.0,
-          "sell": 34399.0
+          "buy_cash": 33287.0,
+          "buy_transfer": 33377.0,
+          "sell": 34290.0
         }
       ],
       "error": false,
@@ -81,32 +81,32 @@
         {
           "currency": "USD",
           "buy_cash": null,
-          "buy_transfer": 25630.0,
-          "sell": 26170.0
+          "buy_transfer": 25685.0,
+          "sell": 26225.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16675.0,
-          "buy_transfer": 16725.0,
-          "sell": 17625.0
+          "buy_cash": 16572.0,
+          "buy_transfer": 16622.0,
+          "sell": 17522.0
         },
         {
           "currency": "EUR",
           "buy_cash": null,
-          "buy_transfer": 27531.0,
-          "sell": 29111.0
+          "buy_transfer": 27479.0,
+          "sell": 29059.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 155.78,
-          "buy_transfer": 156.28,
-          "sell": 167.28
+          "buy_cash": 156.08,
+          "buy_transfer": 156.58,
+          "sell": 167.58
         },
         {
           "currency": "GBP",
-          "buy_cash": 33292.0,
-          "buy_transfer": 33247.0,
-          "sell": 34472.0
+          "buy_cash": 33209.0,
+          "buy_transfer": 33164.0,
+          "sell": 34389.0
         }
       ],
       "error": false,
@@ -117,33 +117,33 @@
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25799.0,
-          "buy_transfer": 25813.0,
-          "sell": 26183.0
+          "buy_cash": 25846.0,
+          "buy_transfer": 25860.0,
+          "sell": 26240.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16587.0,
-          "buy_transfer": 16855.0,
-          "sell": 17442.0
+          "buy_cash": 16493.0,
+          "buy_transfer": 16761.0,
+          "sell": 17344.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 27640.0,
-          "buy_transfer": 27854.0,
-          "sell": 28937.0
+          "buy_cash": 27585.0,
+          "buy_transfer": 27798.0,
+          "sell": 28892.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 154.63,
-          "buy_transfer": 158.28,
-          "sell": 165.42
+          "buy_cash": 154.82,
+          "buy_transfer": 158.47,
+          "sell": 165.69
         },
         {
           "currency": "GBP",
-          "buy_cash": 33077.0,
-          "buy_transfer": 33463.0,
-          "sell": 34406.0
+          "buy_cash": 32946.0,
+          "buy_transfer": 33332.0,
+          "sell": 34277.0
         }
       ],
       "error": false,
@@ -154,33 +154,33 @@
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25740.0,
-          "buy_transfer": 25770.0,
-          "sell": 26150.0
+          "buy_cash": 25890.0,
+          "buy_transfer": 25920.0,
+          "sell": 26300.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16692.0,
-          "buy_transfer": 16861.0,
-          "sell": 17453.0
+          "buy_cash": 16536.0,
+          "buy_transfer": 16703.0,
+          "sell": 17300.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 27662.0,
-          "buy_transfer": 27801.0,
-          "sell": 29034.0
+          "buy_cash": 27534.0,
+          "buy_transfer": 27672.0,
+          "sell": 28906.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 156.59,
-          "buy_transfer": 158.17,
-          "sell": 166.15
+          "buy_cash": 156.78,
+          "buy_transfer": 158.36,
+          "sell": 166.34
         },
         {
           "currency": "GBP",
-          "buy_cash": 33106.0,
-          "buy_transfer": 33373.0,
-          "sell": 34404.0
+          "buy_cash": 32944.0,
+          "buy_transfer": 33210.0,
+          "sell": 34241.0
         }
       ],
       "error": false,
@@ -191,33 +191,33 @@
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25790.0,
-          "buy_transfer": 25820.0,
-          "sell": 26180.0
+          "buy_cash": 25830.0,
+          "buy_transfer": 25860.0,
+          "sell": 26220.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16746.0,
-          "buy_transfer": 16855.0,
-          "sell": 17433.0
+          "buy_cash": 16657.0,
+          "buy_transfer": 16766.0,
+          "sell": 17340.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 27684.0,
-          "buy_transfer": 27795.0,
-          "sell": 28913.0
+          "buy_cash": 27638.0,
+          "buy_transfer": 27749.0,
+          "sell": 28864.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 157.89,
-          "buy_transfer": 158.68,
-          "sell": 165.69
+          "buy_cash": 158.13,
+          "buy_transfer": 158.92,
+          "sell": 165.95
         },
         {
           "currency": "GBP",
           "buy_cash": null,
-          "buy_transfer": 33382.0,
-          "sell": 34405.0
+          "buy_transfer": 33280.0,
+          "sell": 34299.0
         }
       ],
       "error": false,
@@ -234,33 +234,33 @@
       "rates": [
         {
           "currency": "USD",
-          "buy_cash": 25810.0,
-          "buy_transfer": 25810.0,
-          "sell": 26180.0
+          "buy_cash": 25850.0,
+          "buy_transfer": 25850.0,
+          "sell": 26250.0
         },
         {
           "currency": "AUD",
-          "buy_cash": 16755.0,
-          "buy_transfer": 16855.0,
-          "sell": 17780.0
+          "buy_cash": 16658.0,
+          "buy_transfer": 16758.0,
+          "sell": 17683.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 27796.0,
-          "buy_transfer": 27826.0,
-          "sell": 29549.0
+          "buy_cash": 27770.0,
+          "buy_transfer": 27800.0,
+          "sell": 29525.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 157.87,
-          "buy_transfer": 158.37,
-          "sell": 168.89
+          "buy_cash": 158.18,
+          "buy_transfer": 158.68,
+          "sell": 169.21
         },
         {
           "currency": "GBP",
-          "buy_cash": 33369.0,
-          "buy_transfer": 33419.0,
-          "sell": 35174.0
+          "buy_cash": 33250.0,
+          "buy_transfer": 33300.0,
+          "sell": 35069.0
         }
       ],
       "error": false,
