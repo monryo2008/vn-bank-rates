@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:10:35.828794+07:00",
+  "updated_at": "2027-01-02T11:42:08.712736+07:00",
   "banks": {
     "vietcombank": {
       "name": "Vietcombank",
@@ -86,9 +86,9 @@
         },
         {
           "currency": "AUD",
-          "buy_cash": 16407.0,
-          "buy_transfer": 16457.0,
-          "sell": 17357.0
+          "buy_cash": 16406.0,
+          "buy_transfer": 16456.0,
+          "sell": 17356.0
         },
         {
           "currency": "EUR",
@@ -123,27 +123,27 @@
         },
         {
           "currency": "AUD",
-          "buy_cash": 16327.0,
-          "buy_transfer": 16595.0,
-          "sell": 17197.0
+          "buy_cash": 16304.0,
+          "buy_transfer": 16572.0,
+          "sell": 17171.0
         },
         {
           "currency": "EUR",
-          "buy_cash": 26944.0,
-          "buy_transfer": 27154.0,
-          "sell": 28268.0
+          "buy_cash": 26780.0,
+          "buy_transfer": 26991.0,
+          "sell": 28104.0
         },
         {
           "currency": "JPY",
-          "buy_cash": 153.25,
-          "buy_transfer": 156.9,
-          "sell": 164.21
+          "buy_cash": 152.82,
+          "buy_transfer": 156.47,
+          "sell": 163.78
         },
         {
           "currency": "GBP",
-          "buy_cash": 32276.0,
-          "buy_transfer": 32659.0,
-          "sell": 33634.0
+          "buy_cash": 32159.0,
+          "buy_transfer": 32542.0,
+          "sell": 33514.0
         }
       ],
       "error": false,
